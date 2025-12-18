@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+license: "GPL-3.0-or-later"
+authors:
+  - family-names: "Choudhury"
+    given-names: "Atreya"
+    orcid: "https://orcid.org/0009-0003-4975-0515"
+title: "rna-vel-bench-integration"
+version: 1.0.0
+url: "https://github.com/atchox/rna-vel-bench-integration"
